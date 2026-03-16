@@ -32,15 +32,30 @@ npm install
 npm start
 ```
 
-3. Run on your device:
-   - Install the Expo Go app on your iOS or Android device
-   - Scan the QR code from the terminal
+3. Run on your platform:
 
-Or run on emulator:
-```bash
-npm run android  # For Android
-npm run ios      # For iOS
-```
+   **Mobile (iOS/Android):**
+   - Install the Expo Go app on your device
+   - Scan the QR code from the terminal
+   
+   **Or use emulators:**
+   ```bash
+   npm run android  # For Android emulator
+   npm run ios      # For iOS simulator (macOS only)
+   ```
+   
+   **Web:**
+   ```bash
+   npm run web      # For web browser
+   ```
+
+### Verified Compatibility
+
+✅ **iOS** - Tested with Expo Go and iOS Simulator  
+✅ **Android** - Tested with Expo Go and Android Emulator  
+✅ **Web** - Tested in Chrome, Safari, and Firefox
+
+All package versions are compatible with Expo SDK 49 and work across all platforms.
 
 ## How It Works
 
@@ -81,4 +96,3 @@ You can customize the app by:
 ## License
 
 This is a demo project for testing purposes.
-
